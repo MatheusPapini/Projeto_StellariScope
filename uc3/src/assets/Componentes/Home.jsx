@@ -8,7 +8,7 @@ import Centro from '../imagens/planetario-centro.png'
 import Nacional from '../imagens/planetario-nacional.png'
 import Valongo from '../imagens/planetario-valongo.png'
 import Moraes from '../imagens/planetario-moraes.png'
-import Brasopolis from '../imagens/planetario-Brasopolis.png'
+import Brasopolis from '../imagens/planetario-brasopolis.png'
 import Carrosel from './Carrossel'
 import Carrossel_cliente from './Carrossel_cliente'
 
