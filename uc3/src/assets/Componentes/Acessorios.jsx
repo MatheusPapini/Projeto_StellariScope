@@ -49,8 +49,7 @@ function Acessorios() {
   return (
     <div className={Styles.Telescopios}>
       {produtos.map((item, index) => (
-        <a href="#" className={Styles.caixa1} key={index}>
-          {/* Tarja da categoria */}
+        <div className={Styles.caixa1} key={index}>
           <div className={`${Styles.categoria} ${item.categoria === 'Aluguel' ? Styles.aluguel : Styles.compra}`}>
             {item.categoria}
           </div>
@@ -63,7 +62,7 @@ function Acessorios() {
             <p className={Styles.preco}>{item.preco}</p>
             <p className={Styles.nome}>{item.nome}</p>
           </div>
-        </a>
+        </div>
       ))}
     </div>
   );

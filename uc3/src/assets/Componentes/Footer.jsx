@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import Styles from '../css/Footer.module.css'
 
 function Footer(){
@@ -5,19 +6,19 @@ function Footer(){
     return(
         <footer>
             <div className={Styles.conteudo}>
-                <a className={Styles.logo} href="#"></a>
+                <Link className={Styles.logo} to="/" aria-label="Ir para a página inicial"></Link>
                 <div className={Styles.linha}></div>
 
                 <div className={Styles.conteudo1}>
-                    <a className={Styles.info} href="#"> ✦Início </a>
-                    <a className={Styles.info} href="#"> ✦Produtos </a>
-                    <a className={Styles.info} href="#"> ✦Explorar </a>
+                    <Link className={Styles.info} to="/"> ✦Início </Link>
+                    <Link className={Styles.info} to="/Loja"> ✦Produtos </Link>
+                    <Link className={Styles.info} to="/Planetario"> ✦Explorar </Link>
                 </div>
 
                 <div className={Styles.conteudo2}>
-                    <a className={Styles.info} href="#"> ✦Sobre nós </a>
-                    <a className={Styles.info1} href="#"> ✦Institucional </a>
-                    <a className={Styles.info1} href="#"> ✦Nossa equipe </a>
+                    <Link className={Styles.info} to="/Sobre"> ✦Sobre nós </Link>
+                    <Link className={Styles.info1} to="/Sobre"> ✦Institucional </Link>
+                    <Link className={Styles.info1} to="/Sobre"> ✦Nossa equipe </Link>
                 </div>
                 <div className={Styles.redes}>
                     <a className={Styles.instagram} href="#"></a>

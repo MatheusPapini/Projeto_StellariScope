@@ -1,4 +1,5 @@
 import Styles from '../css/Produtos1.module.css'
+import { useNavigate } from 'react-router-dom'
 import foto1 from '../imagens/telescopio1.png'
 import foto2 from '../imagens/telescopio2.png'
 import foto3 from '../imagens/telescopio3.png'
@@ -8,6 +9,7 @@ import imagem3 from '../imagens/foto4.png'
 
 
 function Produtos() {
+    const navigate = useNavigate()
 
     return (
         <section className={Styles.produtos}>
@@ -39,7 +41,13 @@ function Produtos() {
                             <button className={Styles.calcularBtn}>Calcular</button>
                         </div>
                     </div>
-                    <button className={Styles.Btn}>Adicionar ao carrinho</button>
+                    <button
+                        className={Styles.Btn}
+                        type="button"
+                        onClick={() => navigate('/Carrinho')}
+                    >
+                        Adicionar ao carrinho
+                    </button>
                 </div>
             </section>
             <section className={Styles.tela3D}>

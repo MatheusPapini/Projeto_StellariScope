@@ -6,7 +6,7 @@ function Header(){
     return(
         
         <header>
-            <a href="#" className={Styles.logo}></a>
+            <Link to="/" aria-label="Ir para a página inicial" className={Styles.logo}></Link>
 
             <nav id="navegar">
                 <ul>

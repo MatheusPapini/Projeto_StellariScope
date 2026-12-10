@@ -19,6 +19,10 @@ function Dados() {
   };
 
   const toggleEdit = () => setIsEditing((prev) => !prev);
+  const formatBirthDate = (date) => {
+    const [year, month, day] = date.split('-');
+    return `${day}/${month}/${year}`;
+  };
 
   return (
     <div className={Styles.container}>
@@ -64,7 +68,7 @@ function Dados() {
                 onChange={handleChange}
               />
             ) : (
-              new Date(userData.birthDate).toLocaleDateString('pt-BR')
+              formatBirthDate(userData.birthDate)
             )}
           </div>
           <div>

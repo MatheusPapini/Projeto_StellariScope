@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import './App.css';
 import Header from './assets/Componentes/Header.jsx';
 import Home from './assets/Componentes/Home.jsx';
@@ -31,6 +31,7 @@ function App() {
           <Route path='/Observatorio' element={<Observatorio />} />
           <Route path='/Dados' element={<Dados />} />
           <Route path='/Produto' element={<Produto />} />
+          <Route path='*' element={<Navigate to="/" replace />} />
         </Routes>
         <Footer />
       </Layout>

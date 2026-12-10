@@ -14,13 +14,10 @@ export default function SimpleSlider({ quant, arrayImg = [] }) {
     slidesToScroll: 1,
   };
 
-  console.log("arrayImg:", arrayImg); // debug para ver se está chegando corretamente
-
   return (
     <Slider {...settings}>
       {arrayImg.slice(0, quant).map((item, index) => (
         <div key={index}>
-          {console.log(item)}
           <img src={item} alt={`Slide ${index + 1}`} style={{ width: "100%" }} />
         </div>
       ))}
