@@ -1,7 +1,13 @@
 {
-  "dependencies": {
-    "react-router-dom": "^7.5.3",
-    "react-slick": "^0.30.3",
-    "slick-carousel": "^1.8.1"
+  "name": "stellariscope",
+  "private": true,
+  "workspaces": [
+    "uc3"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=uc3",
+    "build": "npm run build --workspace=uc3",
+    "lint": "npm run lint --workspace=uc3",
+    "preview": "npm run preview --workspace=uc3"
   }
 }
